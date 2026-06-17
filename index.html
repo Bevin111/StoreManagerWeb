@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manner Coffee 组织树 Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-mark" aria-label="Manner Coffee">
+          <span>MANNER</span>
+        </div>
+        <div class="topbar-actions" aria-label="用户操作">
+          <button class="icon-button" type="button" aria-label="用户">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21a8 8 0 0 0-16 0" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="退出">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2v10" />
+              <path d="M18.4 6.6a8 8 0 1 1-12.8 0" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="sidebar" aria-label="组织树">
+          <nav class="tree" id="orgTree" aria-label="Manner Coffee 组织结构">
+            <ul class="tree-list">
+              <li class="tree-node is-expanded" data-node>
+                <div class="tree-row" data-level="0">
+                  <button class="toggle" type="button" aria-label="收起 Manner_Coffee" aria-expanded="true"></button>
+                  <button class="select-box" type="button" aria-label="选择 Manner_Coffee"></button>
+                  <span class="node-icon home-icon" aria-hidden="true"></span>
+                  <span class="node-label">Manner_Coffee</span>
+                </div>
+                <ul class="tree-list">
+                  <li class="tree-node is-expanded" data-node>
+                    <div class="tree-row" data-level="1">
+                      <button class="toggle" type="button" aria-label="收起 上海" aria-expanded="true"></button>
+                      <button class="select-box" type="button" aria-label="选择 上海"></button>
+                      <span class="node-icon city-icon" aria-hidden="true"></span>
+                      <span class="node-label">上海</span>
+                    </div>
+                    <ul class="tree-list">
+                      <li class="tree-node is-expanded" data-node>
+                        <div class="tree-row" data-level="2">
+                          <button class="toggle" type="button" aria-label="收起 崇明区" aria-expanded="true"></button>
+                          <button class="select-box" type="button" aria-label="选择 崇明区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">崇明区</span>
+                        </div>
+                        <ul class="tree-list">
+                          <li class="tree-node is-expanded" data-node>
+                            <div class="tree-row" data-level="3">
+                              <button class="toggle" type="button" aria-label="收起 SH495崇明万达广场店" aria-expanded="true"></button>
+                              <button class="select-box is-selected" type="button" aria-label="选择 SH495崇明万达广场店"></button>
+                              <span class="node-icon store-icon" aria-hidden="true"></span>
+                              <span class="node-label">SH495崇明万达广场店</span>
+                            </div>
+                            <ul class="tree-list">
+                              <li class="tree-node is-leaf" data-node>
+                                <div class="tree-row" data-level="4">
+                                  <span class="toggle toggle-spacer"></span>
+                                  <button class="select-box" type="button" aria-label="选择 SH495崇明万达监控01"></button>
+                                  <span class="node-icon camera-icon" aria-hidden="true"></span>
+                                  <span class="node-label">SH495崇明万达监控01</span>
+                                </div>
+                              </li>
+                              <li class="tree-node is-leaf" data-node>
+                                <div class="tree-row" data-level="4">
+                                  <span class="toggle toggle-spacer"></span>
+                                  <button class="select-box" type="button" aria-label="选择 SH495崇明万达监控02"></button>
+                                  <span class="node-icon camera-icon" aria-hidden="true"></span>
+                                  <span class="node-label">SH495崇明万达监控02</span>
+                                </div>
+                              </li>
+                              <li class="tree-node is-leaf" data-node>
+                                <div class="tree-row" data-level="4">
+                                  <span class="toggle toggle-spacer"></span>
+                                  <button class="select-box" type="button" aria-label="选择 SH495崇明万达监控03"></button>
+                                  <span class="node-icon camera-icon" aria-hidden="true"></span>
+                                  <span class="node-label">SH495崇明万达监控03</span>
+                                </div>
+                              </li>
+                              <li class="tree-node is-leaf" data-node>
+                                <div class="tree-row" data-level="4">
+                                  <span class="toggle toggle-spacer"></span>
+                                  <button class="select-box" type="button" aria-label="选择 SH495崇明万达监控04"></button>
+                                  <span class="node-icon camera-icon" aria-hidden="true"></span>
+                                  <span class="node-label">SH495崇明万达监控04</span>
+                                </div>
+                              </li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </li>
+
+                      <li class="tree-node is-collapsed" data-node>
+                        <div class="tree-row" data-level="2">
+                          <button class="toggle" type="button" aria-label="展开 静安区" aria-expanded="false"></button>
+                          <button class="select-box" type="button" aria-label="选择 静安区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">静安区</span>
+                        </div>
+                        <ul class="tree-list">
+                          <li class="tree-node is-leaf" data-node>
+                            <div class="tree-row" data-level="3">
+                              <span class="toggle toggle-spacer"></span>
+                              <button class="select-box" type="button" aria-label="选择 SH021静安嘉里中心店"></button>
+                              <span class="node-icon store-icon" aria-hidden="true"></span>
+                              <span class="node-label">SH021静安嘉里中心店</span>
+                            </div>
+                          </li>
+                        </ul>
+                      </li>
+
+                      <li class="tree-node is-collapsed" data-node>
+                        <div class="tree-row" data-level="2">
+                          <button class="toggle" type="button" aria-label="展开 徐汇区" aria-expanded="false"></button>
+                          <button class="select-box" type="button" aria-label="选择 徐汇区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">徐汇区</span>
+                        </div>
+                        <ul class="tree-list">
+                          <li class="tree-node is-leaf" data-node>
+                            <div class="tree-row" data-level="3">
+                              <span class="toggle toggle-spacer"></span>
+                              <button class="select-box" type="button" aria-label="选择 SH066徐家汇美罗城店"></button>
+                              <span class="node-icon store-icon" aria-hidden="true"></span>
+                              <span class="node-label">SH066徐家汇美罗城店</span>
+                            </div>
+                          </li>
+                        </ul>
+                      </li>
+
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 黄浦区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">黄浦区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 宝山区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">宝山区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 杨浦区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">杨浦区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 浦东新区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">浦东新区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 长宁区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">长宁区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 闵行区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">闵行区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 虹口区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">虹口区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 普陀区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">普陀区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 嘉定区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">嘉定区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 松江区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">松江区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 青浦区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">青浦区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 奉贤区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">奉贤区</span>
+                        </div>
+                      </li>
+                      <li class="tree-node is-leaf" data-node>
+                        <div class="tree-row" data-level="2">
+                          <span class="toggle toggle-spacer"></span>
+                          <button class="select-box" type="button" aria-label="选择 金山区"></button>
+                          <span class="node-icon district-icon" aria-hidden="true"></span>
+                          <span class="node-label">金山区</span>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </aside>
+
+        <section class="content" aria-label="功能区">
+          <div class="toolbar" role="toolbar" aria-label="页面切换">
+            <button class="tab-button is-active" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="4" width="6" height="6" rx="1" />
+                <rect x="14" y="4" width="6" height="6" rx="1" />
+                <rect x="4" y="14" width="6" height="6" rx="1" />
+                <rect x="14" y="14" width="6" height="6" rx="1" />
+              </svg>
+              告警定制
+            </button>
+            <button class="tab-button" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 3h7l4 4v14H7z" />
+                <path d="M14 3v5h5" />
+                <path d="M10 13h6" />
+                <path d="M10 17h6" />
+              </svg>
+              告警列表
+            </button>
+            <button class="tab-button" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 3h7l4 4v14H7z" />
+                <path d="M14 3v5h5" />
+                <path d="M10 13h6" />
+                <path d="M10 17h6" />
+              </svg>
+              监控截图
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
